@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-04T14:51:11Z",
+  "fetched_at": "2026-12-05T15:37:56Z",
   "program": {
     "help_url": "https://www.stsci.edu/jwst-program-info/visit-help/?program=10678#status",
     "id": "10678",
@@ -7,7 +7,7 @@
     "title": "The JWST/NIRCam Legacy Survey of the Galactic Center",
     "xml_url": "https://www.stsci.edu/jwst-program-info/visits/?program=10678&download="
   },
-  "report_time": "Fri Dec 04 09:51:11 EST 2026",
+  "report_time": "Sat Dec 05 10:37:56 EST 2026",
   "status_counts": {
     "completed": 67,
     "failed": 1,
